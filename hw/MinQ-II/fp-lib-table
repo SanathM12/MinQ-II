@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "MinQ") (type "KiCad") (uri "${KIPRJMOD}/../Part Libraries/MinQ.pretty") (options "KiCad") (descr ""))
+	(lib (name "74HC4051") (type "Legacy") (uri "${KIPRJMOD}/../../74HC4051/CD74HC4051NSR.mod") (options "") (descr ""))
+)

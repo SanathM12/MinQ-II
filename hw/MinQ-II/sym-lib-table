@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "MinQ") (type "KiCad") (uri "${KIPRJMOD}/../Part Libraries/symbols/MinQ.kicad_sym") (options "${KIPRJMOD}/../Part Libraries/symbols/MinQ.kicad_sym") (descr "KiCad"))
+)
